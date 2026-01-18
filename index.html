@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎀 Happy Birthday Bestie 🎂</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="splash" class="splash splash--show" aria-hidden="false">
+    <div class="splash__card">
+      <div class="splash__emoji">🎂🎀</div>
+      <h1 class="splash__title">Itna heran na hooooo U 💖</h1>
+      <p class="splash__text">Loading your surprise… ✨</p>
+
+      <div class="splash__balloons" aria-hidden="true">
+        <span class="balloon b1">🎈</span>
+        <span class="balloon b2">🎈</span>
+        <span class="balloon b3">🎈</span>
+        <span class="balloon b4">🎈</span>
+        <span class="balloon b5">🎈</span>
+      </div>
+
+      <div class="splash__dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <button id="enterBtn" class="splash__btn">Open Surprise 💞</button>
+      <button id="skipBtn" class="splash__skip">Skip ✨</button>
+    </div>
+  </div>
+
+  <div id="app" class="app app--hidden">
+
+    <canvas id="sparkleCanvas" aria-hidden="true"></canvas>
+    <div id="patternLayer" aria-hidden="true"></div>
+    <div id="heartsLayer" aria-hidden="true"></div>
+
+    <header class="hero">
+      <div class="hero__content">
+        <p class="badge">🎉✨ Today is all about you ✨🎀</p>
+
+        <h1 class="title">🎂 Happy Birthday, <span class="name">Bestie</span> 🎈💖</h1>
+
+        <p class="subtitle">
+          🌸 You make life brighter, funnier, and so much more beautiful 💞
+          <br> Here's a little surprise for you Bugsss 🎁✨
+        </p>
+
+        <div class="hero__actions">
+          <button id="startBtn" class="btn btn--primary">💝 Start the Surprise 🎊</button>
+        </div>
+
+        <div class="hero__hint">
+          <span class="pulseDot"></span>
+          👆 Tip: Card par press kro ✨💗
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="memories" class="section">
+        <div class="section__head">
+          <h2>💞 Our Memories 📸✨</h2>
+          <p>🩷 Sabse achy lamhaat 🩷</p>
+        </div>
+
+        <div class="grid" id="cardsGrid">
+          <article class="card reveal" data-img="pic 1.jpeg" data-caption="U said: Lover ky kuch lagte">
+            <div class="card__imgWrap">
+              <img src="pic 3.jpeg" alt="Memory 1" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>My First gift given to someone 💕</h3>
+              <p>Forever one of my favorites ✨</p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-img="pic 2.jpeg" data-caption="Our First Picture Together">
+            <div class="card__imgWrap">
+              <img src="pic 4.jpeg" alt="Memory 2" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>First Picture 🌸</h3>
+              <p>Masom my, Moo udhar kr lia taky ap pani piyo</p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-img="pic 6.jpg" data-caption="A moment I’ll keep in my heart 💖">
+            <div class="card__imgWrap">
+              <img src="pic 5.jpeg" alt="Memory 3" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>Your First Gift for me 🫶</h3>
+              <p>Pure happiness 🩷</p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-img="pic 8.jpeg" data-caption="Best hangout (Last Day of semester) ✨">
+            <div class="card__imgWrap">
+              <img src="pic 7.jpeg" alt="Memory 4" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>Us Combo 😄</h3>
+              <p>Iconic, as always 💅✨</p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-img="pic 12.jpg" data-caption="My favorite Pic of your's lekin u ko achi nai lagti :(">
+            <div class="card__imgWrap">
+              <img src="pic 11.jpg" alt="Memory 5" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>Best Birthday 💞</h3>
+              <p>My comfort person 🥹</p>
+            </div>
+          </article>
+
+          <article class="card reveal" data-img="pic 10.jpeg" data-caption="My Project Partner ✨">
+            <div class="card__imgWrap">
+              <img src="pic 9.jpg" alt="Memory 6" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>From DAA till FYP-2 🌙</h3>
+              <p>Always you & me 🩷</p>
+            </div>
+          </article>
+          <article class="card reveal" data-img="pic 17.png" data-caption="Cutiee Pie'ssssss 🥹">
+            <div class="card__imgWrap">
+              <img src="pic 18.png" alt="Memory 6" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>Phopho & Salaar Duo 🩷</h3>
+              <p>Bugsss x Phuss 🎀</p>
+            </div>
+          </article>
+          <article class="card reveal" data-img="pic 14.jpeg" data-caption="More adventures like this, please 🥹">
+            <div class="card__imgWrap">
+              <img src="pic 13.jpg" alt="Memory 6" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>Humy kese bhool sakty 🌙</h3>
+              <p>Phuss ka favorite 💅</p>
+            </div>
+          </article>
+          <article class="card reveal" data-img="pic 19.png" data-caption="Jealous of this picture, but it's your BDay. PS: Achi picture Buhat 🎀 ">
+            <div class="card__imgWrap">
+              <img src="pic 20.png" alt="Memory 6" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <h3>My two favorites 🌙</h3>
+              <p>Hamesha khush raho DONO 🩷</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wish">
+        <div class="wish__card">
+          <h2>🌙 Happy Birthday Bugsss, Bhongooo, Khotu, Stupaaad kahi ki 💖</h2>
+          <p>
+            Socha kuch Extraordinary kro is saal 😂. Many More to come InshaAllah InshaAllah, Buhat sari memories or bhi add kr sakta tha lekin i wanted to dedicate these memories with the most loved and memorable moment of our lives, Really loved spending my moments with you Hifza, Is Boring si university my you made things so special ky wo cheez hamesha mere sy joor chuki hai kabhi nai nikal sakti, ALL BECAUSE OF YOU KHOTUUUU.
+            Allah apko hamesha hamesha khush rakhe, abad rakhy, mera dil apke liye saaf hai hamesha rahy ga ✨ , agar mere sy koi bhi ghalti ho gai ho to please mujhe maaf krna, i know buhat bewakoof or unpredictible sa hoon my pata nai kia kia kr jata hoon, Bhool Chuk Maafi USTAAD Gee.
+            May your year be full of peace, love, success, and the kind of happiness that stays 💐✨
+            <br> Always remember: you're special, you're loved, and I'm proud of you 💗
+            <br> Happy 20th to you Hifza Fayyaz 🧸✨
+          </p>
+          <p class="wish__sig">- Apka Dost 💞 </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <div class="lightbox__overlay" id="lightboxOverlay"></div>
+      <div class="lightbox__content" role="dialog" aria-modal="true" aria-label="Memory preview">
+        <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
+        <img id="lightboxImg" src="" alt="Expanded memory" />
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </div>
+
+</body>
+</html>
